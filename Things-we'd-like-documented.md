@@ -1,35 +1,58 @@
-## Building & Debugging
+### Building & Debugging
 * Building source files on x86 / x64 / arm targets
  * [[Forum Link - Cross-compiling Go code (develop on Mac, run on Ninja Sphere)|https://discuss.ninjablocks.com/t/cross-compiling-go-code-develop-on-mac-run-on-ninja-sphere/3190]]
-***
-* The Sphere app
-  * IOS
-  * Android
-* Running your own cloud 
-* Master / slave Sphere detection and setup
-* MQTT
+
+---
+### The Sphere app
+* IOS
+* Android
+
+---
+### Running your own cloud
+* Pre-req
+ * Install
+ * Run
+
+---
+### Master / slave Sphere detection and setup
+
+---
+### MQTT
  * About the MQTT service in use on the Sphere - RabbitMQ?
  * List of topics
  * [[mqtt-proxy|https://github.com/ninjasphere/mqtt-proxy]]
+
+---
+### Sphere Architecture
 * [[sphere-nodejs-director|https://github.com/ninjasphere/sphere-nodejs-director]]
  * Component 'Picture' - demonstrate the logical and physical component architecture
  * The "core" of the Sphere? 
  * Is this the same as the sphere-director on the Ninja Sphere?
-* sphere-go-led-controller (LED matrix and gesture controller)
+
+---
+### sphere-go-led-controller (LED matrix and gesture controller)
  * Image / Icon sizes and samples
   * [[Forum Link - Images on LED Matrix|https://discuss.ninjablocks.com/t/images-on-led-matrx/3587]]
  * Custom firmware on the GestIC chips?
-* BLE and BLE tags
+
+---
+### BLE and BLE tags
  * Custom firmware on the tags?
 * The Cloud
 * Pairing process
 * Factory reset process
  * @Grayda has a Sphere that doesn't accept factory resetting via USB. Bootloader (or something) needs updating. Good test case for documenting factory reset and updating bootloader
+
+---
+### Sphere API
 * go-ninja (Ninja Sphere API)
  * Writing drivers using go-ninja
   * [[sphere-orvibo|http://github.com/Grayda/sphere-orvibo]], [[milight|https://github.com/kteza1/ninjasphere-limitlessled]], [[driver-lg-tv|https://github.com/mcmadhatter/driver-lg-tv]] as samples of third party drivers
  * UI creation using go-ninja/suits
   * [[Forum Link - Driver development. Devices and UI|https://discuss.ninjablocks.com/t/driver-development-devices-and-ui/3251]]
+
+---
+### Channels and Protocols
 * Supported channels
   - brightness
   - onOff
@@ -44,6 +67,9 @@
   - tv
   - node
   - How to add new ones
+
+---
+### Sphere Apps
 * Ninja Sphere apps
  * How to write one
   * [[Blog Post - Tap to Ride: An Uber button for the Ninja Sphere|http://blog.ninjablocks.com/ideas/tap-to-ride-an-uber-button-for-the-ninja-sphere/]], [[Blog Post - Writing your first Ninja Sphere driver|http://blog.ninjablocks.com/labs/writing-your-first-ninja-sphere-driver/]]
