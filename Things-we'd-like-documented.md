@@ -16,7 +16,7 @@
 * The Cloud
 * Pairing process
 * Factory reset process
- * @Grayda has a Sphere that doesn't accept factory resetting via USB. Good test case for documenting factory reset
+ * @Grayda has a Sphere that doesn't accept factory resetting via USB. Bootloader (or something) needs updating. Good test case for documenting factory reset and updating bootloader
 * go-ninja (Ninja Sphere API)
  * Writing drivers using go-ninja
   * [[sphere-orvibo|http://github.com/Grayda/sphere-orvibo]], [[milight|https://github.com/kteza1/ninjasphere-limitlessled]], [[driver-lg-tv|https://github.com/mcmadhatter/driver-lg-tv]] as samples of third party drivers
