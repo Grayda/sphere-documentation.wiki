@@ -82,4 +82,9 @@
   * [[Blog Post - Tap to Ride: An Uber button for the Ninja Sphere|http://blog.ninjablocks.com/ideas/tap-to-ride-an-uber-button-for-the-ninja-sphere/]], [[Blog Post - Writing your first Ninja Sphere driver|http://blog.ninjablocks.com/labs/writing-your-first-ninja-sphere-driver/]]
  * Security lights app
  * Support agent app?
- * Scheduler app
+ * Scheduler app - Martyn to document use of the app
+
+---
+### User Docs
+* Error messages - Martyn to document.
+* Reset Modes - Martyn to document.
