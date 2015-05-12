@@ -29,19 +29,19 @@
  * UI creation using go-ninja/suits
   * [[Forum Link - Driver development. Devices and UI|https://discuss.ninjablocks.com/t/driver-development-devices-and-ui/3251]]
  * Supported channels
-  * brightness
-  * onOff
-  * more more
+  - brightness
+  - onOff
+  - more more
  * Supported protocols
-  * light
-  * mediaplayer
-  * fan 
-  * heater
-  * plantsensor 
-  * lamp
-  * tv
-  * node
-  * How to add new ones
+  - light
+  - mediaplayer
+  - fan 
+  - heater
+  - plantsensor 
+  - lamp
+  - tv
+  - node
+  - How to add new ones
 * Ninja Sphere apps
  * How to write one
   * [[Blog Post - Tap to Ride: An Uber button for the Ninja Sphere|http://blog.ninjablocks.com/ideas/tap-to-ride-an-uber-button-for-the-ninja-sphere/]], [[Blog Post - Writing your first Ninja Sphere driver|http://blog.ninjablocks.com/labs/writing-your-first-ninja-sphere-driver/]]
