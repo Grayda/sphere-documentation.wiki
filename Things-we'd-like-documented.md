@@ -89,4 +89,4 @@
 ### User Docs
 * Error messages - Martyn to document.
 * Reset Modes - [[reset button modes|http://github.com/Grayda/sphere-documentation/wiki/reset button modes]]
-* LED Images and their meaning - 
+* LED Images and their meaning - [[LED Images and their meaning|http://github.com/Grayda/sphere-documentation/wiki/LED Images and their meaning]]
