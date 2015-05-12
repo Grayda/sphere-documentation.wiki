@@ -88,4 +88,4 @@
 ---
 ### User Docs
 * Error messages - Martyn to document.
-* Reset Modes -  * [[reset button modes|http://github.com/Grayda/reset button modes]]
+* Reset Modes - [[reset button modes|http://github.com/Grayda/sphere-documentation/reset button modes]]
