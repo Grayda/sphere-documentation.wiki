@@ -1,6 +1,8 @@
 ### Building & Debugging
 * Building source files on x86 / x64 / arm targets
  * [[Forum Link - Cross-compiling Go code (develop on Mac, run on Ninja Sphere)|https://discuss.ninjablocks.com/t/cross-compiling-go-code-develop-on-mac-run-on-ninja-sphere/3190]]
+* Useful command line tools
+ * [[ Removing Devices from Sphere|https://discuss.ninjablocks.com/t/removing-old-devices/3456/4]]
 
 ---
 ### The Sphere app
