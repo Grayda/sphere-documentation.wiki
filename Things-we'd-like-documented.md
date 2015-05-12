@@ -1,3 +1,8 @@
+### How to Write and Publish the documentation
+* Sphinx & Ninja theme
+* Publishing and hosting the documentation
+
+---
 ### Building & Debugging
 * Building source files on x86 / x64 / arm targets
  * [[Forum Link - Cross-compiling Go code (develop on Mac, run on Ninja Sphere)|https://discuss.ninjablocks.com/t/cross-compiling-go-code-develop-on-mac-run-on-ninja-sphere/3190]]
