@@ -19,6 +19,7 @@
 * Pre-req
  * Install
  * Run
+* Using pre-existing 'cloud' options, IBM Bluemix for example. @theshaun to look into
 
 ---
 ### Master / slave Sphere detection and setup
