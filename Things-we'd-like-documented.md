@@ -54,7 +54,7 @@
 ---
 ### Sphere API
 * go-ninja (Ninja Sphere API)
- * Writing drivers using go-ninja
+ * Writing drivers using go-ninja - @Grayda
   * [[sphere-orvibo|http://github.com/Grayda/sphere-orvibo]], [[milight|https://github.com/kteza1/ninjasphere-limitlessled]], [[driver-lg-tv|https://github.com/mcmadhatter/driver-lg-tv]] as samples of third party drivers
  * UI creation using go-ninja/suits
   * [[Forum Link - Driver development. Devices and UI|https://discuss.ninjablocks.com/t/driver-development-devices-and-ui/3251]]
