@@ -14,7 +14,7 @@
 ---
 ### The Sphere app
 * IOS
-* Android
+* Android - Link to hosted repository for .apk file? (JasonCampey)
 
 ---
 ### Running your own cloud
