@@ -28,11 +28,11 @@
   * [[sphere-orvibo|http://github.com/Grayda/sphere-orvibo]], [[milight|https://github.com/kteza1/ninjasphere-limitlessled]], [[driver-lg-tv|https://github.com/mcmadhatter/driver-lg-tv]] as samples of third party drivers
  * UI creation using go-ninja/suits
   * [[Forum Link - Driver development. Devices and UI|https://discuss.ninjablocks.com/t/driver-development-devices-and-ui/3251]]
- * Supported channels
+* Supported channels
   - brightness
   - onOff
   - more more
- * Supported protocols
+* Supported protocols
   - light
   - mediaplayer
   - fan 
