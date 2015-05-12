@@ -1,6 +1,8 @@
 
 Reset Button Modes
 
+The Ninja Sphere has a small, recessed, reset button on the base in the center of the Sphere (and in the middle of the ring that runs around part of the base). This button can be held in to perform a variety of resets. The button may be hard to press in, so keep pressing until you hear a soft "click"
+
 When the sphere ships from the factory, the reset button can do one of three things:
 
 * reboot (green)
