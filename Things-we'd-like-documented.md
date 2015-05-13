@@ -4,6 +4,7 @@
 
 ---
 ### Building & Debugging
+
 * Setting up Development environment
  * [[ Ninja Blog Link - Setting up your Ninja Sphere development environment|http://blog.ninjablocks.com/updates/setting-up-your-ninja-sphere-development-environment/]]
 * Building source files on x86 / x64 / arm targets
@@ -27,11 +28,11 @@
 ### Master / slave Sphere detection and setup
 
 ---
-### MQTT
+### MQTT and REST
  * About the MQTT service in use on the Sphere - RabbitMQ?
  * List of topics
  * [[mqtt-proxy|https://github.com/ninjasphere/mqtt-proxy]]
-
+ * Using REST
 ---
 ### Sphere Architecture
 * [[sphere-nodejs-director|https://github.com/ninjasphere/sphere-nodejs-director]]
@@ -56,7 +57,7 @@
 ---
 ### Sphere API
 * go-ninja (Ninja Sphere API)
- * Writing drivers using go-ninja - @Grayda
+ * [[Writing drivers using go-ninja|Writing drivers in Go using go ninja (the Ninja Sphere API)]] - @Grayda
   * [[sphere-orvibo|http://github.com/Grayda/sphere-orvibo]], [[milight|https://github.com/kteza1/ninjasphere-limitlessled]], [[driver-lg-tv|https://github.com/mcmadhatter/driver-lg-tv]] as samples of third party drivers
  * UI creation using go-ninja/suits
   * [[Forum Link - Driver development. Devices and UI|https://discuss.ninjablocks.com/t/driver-development-devices-and-ui/3251]]
