@@ -1,3 +1,5 @@
+This document gives info about the working model of a ninjasphere driver/module which might help developers create drivers in other programming languages
+
 [Work in progress. Don't read yet]
 
 
@@ -56,6 +58,10 @@ type Connection struct {
 	services  []model.ServiceAnnouncement
 }
 ```
+
+##### 1. RPC CLIENT
+
+##### 2. RPC SERVER
 
 
 ## COMPONENTS OF A NINJA DRIVER
