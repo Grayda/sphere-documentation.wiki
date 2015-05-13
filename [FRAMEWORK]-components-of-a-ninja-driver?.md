@@ -1,7 +1,64 @@
+[Work in progress. Don't read yet]
 
-// Similar to classes in oops, embedding DriverSupport, FakeDriverConfig sturct will make FakeDriver Struct inherit the properties of **DriverSupport** and **FakeDriverConfig**
 
-  type FakeDriver struct {
+Similar to classes in Object oriented programming, embedding **DriverSupport**, **FakeDriverConfig** structs will make **FakeDriver** Struct inherit the properties of **DriverSupport** and **FakeDriverConfig**.
+
+```
+type FakeDriver struct {
 	support.DriverSupport
 	config *FakeDriverConfig
-  }
+}
+
+// ModuleSupport is contains implementations of methods that are common to all modules whether they
+// be apps or drivers. It provides access to, the module information, the logger and the connection
+// to the local message bus.
+
+type ModuleSupport struct {          // Alias to driver support 
+	Info   *model.Module
+	Log    *logger.Logger
+	Conn   *ninja.Connection
+	sender func(event string, payload interface{}) error
+}
+```
+
+### INFO
+
+The below 2 structs provide full information about the driver. When you initialize a driver with `err := driver.Init(info)` you provide it with `info *model.Module` which is a combination of below structs
+
+```
+type Module struct {
+	ServiceAnnouncement
+	ID          string `json:"id" redis:"id"`                                         // mqtt connects with this id
+	Name        string `json:"name" redis:"name"`
+	Version     string `json:"version" redis:"version"`
+	Description string `json:"description" redis:"description"`
+	Author      string `json:"author" redis:"author"`
+	License     string `json:"license" redis:"license"`
+}
+
+type ServiceAnnouncement struct {
+	Topic            string    `json:"topic" redis:"topic"`                            //mqtt topic subscribed by this driver
+	Schema           string    `json:"schema" redis:"schema"`
+	SupportedMethods *[]string `json:"supportedMethods" redis:"supportedMethods,json"` //methods supported by this driver
+	SupportedEvents  *[]string `json:"supportedEvents" redis:"supportedEvents,json"`
+}
+```
+### NINJA CONNECTION
+
+Each ninja connection is a comnination of `mqtt connection + rpc server + rpc client`
+
+```
+type Connection struct {
+	mqtt      bus.Bus
+	log       *logger.Logger
+	rpc       *rpc.Client
+	rpcServer *rpc.Server
+	services  []model.ServiceAnnouncement
+}
+```
+
+
+## COMPONENTS OF A NINJA DRIVER
+
+1. Info           *model.Module --> Info is the combination of above 2 structs 
+2. NinaConnection *ninja.Connection
