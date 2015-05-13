@@ -1,6 +1,9 @@
-This document gives info about the working model of a ninjasphere driver/module which might help developers create drivers in other programming languages
+**```This document gives info about the working model of a ninjasphere driver/module which might help developers create drivers in other programming languages```**
 
-[Work in progress. Don't read yet]
+**[Work in progress. Don't read yet]**
+
+
+
 
 
 Similar to classes in Object oriented programming, embedding **DriverSupport**, **FakeDriverConfig** structs will make **FakeDriver** Struct inherit the properties of **DriverSupport** and **FakeDriverConfig**.
@@ -66,5 +69,5 @@ type Connection struct {
 
 ## COMPONENTS OF A NINJA DRIVER
 
-1. Info           *model.Module --> Info is the combination of above 2 structs 
-2. NinaConnection *ninja.Connection
+* `Info           *model.Module    `
+* `NinaConnection *ninja.Connection`
