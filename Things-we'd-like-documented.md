@@ -29,7 +29,7 @@
 
 ---
 ### MQTT and REST
- * About the MQTT service in use on the Sphere - RabbitMQ?
+ * [[About the MQTT service in use on the Sphere|MQTT]] - RabbitMQ?
  * List of topics
  * [[mqtt-proxy|https://github.com/ninjasphere/mqtt-proxy]]
  * Using REST
