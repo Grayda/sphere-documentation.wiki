@@ -6,7 +6,7 @@
  * [[Announcements from drivers that a config page on Labs should be shown|https://github.com/Grayda/sphere-orvibo/blob/master/driver.go#L115-L117]]
  * Data from waypoints published via MQTT
   * `$device/[waypoint uuid]/TEMPPATH/rssi`
-  * `$location/waypoints` also exists, but MQTT.lens shows [2] as the data?
+  * `$location/waypoints` also exists, but MQTT.lens shows [2] as the data. Seems to show the number of waypoints seen by the Spheramids
 * Subscribing to a topic accepts wildcards
  * Use + for single level (e.g. `something/topic/+` would include `something/topic/1` and `something/topic/2`)
  * Use # for multi-level (e.g. `something/topic/#` would include all of the above, plus levels below, such as `something/topic/1/hello`)
