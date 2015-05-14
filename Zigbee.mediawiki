@@ -1,0 +1,13 @@
+How to view the debug logs for zigbee:
+Found on forums here: https://discuss.ninjablocks.com/t/other-zigbee-smart-sockets-working/3408/6
+
+<pre>More interesting can be the logs from the Ninja Zigbee driver. To get these, you can run these commands:
+
+nservice driver-go-zigbee stop
+cd /opt/ninjablocks/drivers/driver-go-zigbee
+sudo DEBUG=t PATH=/opt/ninjablocks/bin:$PATH ./driver-go-zigbee 2>&1 | tee /tmp/driver-go-zigbee.log
+When you are done collecting log output, interrupt the driver with ctrl-C and then run:
+
+nservice driver-go-zigbee start
+to start the normal driver up again.
+</pre>
