@@ -35,5 +35,6 @@ Fields:
 |---|---|---|---|---|---|---|
 |  Martyn (Mdub) |No|Yes |Yes |Yes |Yes - Doc. |No
 |  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Trilateration| Documentation |
+|  Ravi (RTR) |c, python, go, rust| Yes| Yes| No| Sphere framework documentation|
 |   |   |   |   |   |  |  |
 |   |   |   |   |   |  |  |
