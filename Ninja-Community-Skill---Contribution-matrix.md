@@ -31,10 +31,10 @@ Fields:
 
 
 
-|Name| Coder Skill Set | Doc. Skill |Sphere|Block|Feature 1|Feature 2
+|Name| Coder Skill Set | Doc. Skill |Sphere|Block|Trilateration|Documentation
 |---|---|---|---|---|---|---|
 |  Martyn (Mdub) |No|Yes |Yes |Yes |Yes - Doc. |No
-|  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Trilateration| Documentation |
+|  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Yes| Documentation |
 |  Ravi (RTR) |c, python, go, rust| Yes| Yes| No| Sphere framework documentation|
 |   |   |   |   |   |  |  |
 |   |   |   |   |   |  |  |
