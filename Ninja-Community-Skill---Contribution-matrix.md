@@ -34,6 +34,6 @@ Fields:
 |Name| Coder Skill Set | Doc. Skill |Sphere|Block|Feature 1|Feature 2
 |---|---|---|---|---|---|---|
 |  Martyn (Mdub) |No|Yes |Yes |Yes |Yes - Doc. |No
-|   |   |   |   |   |  |  |
+|  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Trilateration| Documentation |
 |   |   |   |   |   |  |  |
 |   |   |   |   |   |  |  |
