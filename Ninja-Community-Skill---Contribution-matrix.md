@@ -34,7 +34,7 @@ Fields:
 |Name| Coder Skill Set | Doc. Skill |Sphere|Block|Trilateration|Sphere framework documentation
 |---|---|---|---|---|---|---|
 |  Martyn (Mdub) |No|Yes |Yes |Yes |Yes - Doc Only. |Yes
-|  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Yes| No |
+|  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Yes| Yes |
 |  Ravi (RTR) |c, python, go, rust| Yes| Yes| No| No|Yes|
 |   |   |   |   |   |  |  |
 |   |   |   |   |   |  |  |
