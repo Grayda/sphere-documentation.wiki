@@ -11,3 +11,5 @@ When you are done collecting log output, interrupt the driver with ctrl-C and th
 nservice driver-go-zigbee start
 to start the normal driver up again.
 </pre>
+
+The above commands stop the regular ZigBee driver, goes to the driver directory, turns on debug mode and adds /opt/ninjablocks/bin to $PATH before starting the driver manually (with stderr being redirected to stdout) and finally the whole lot is piped to a log file in /tmp/
