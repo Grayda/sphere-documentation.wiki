@@ -39,5 +39,6 @@ Fields:
 |  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Yes| Yes ||
 |  Ravi (RTR) |c, python, go, rust| Yes| Yes| No| No|Yes||
 |  Paul (paulcull)| nodejs, some go|Yes|Yes|Yes|No|Yes|No|
+|  Lindsay (lindsaymarkward) | Python, C/C++, Java, HTML, CSS | Yes, HTML, MD | Yes | No/maybe | No | Yes | Yes |
 |   |   |   |   |   |  |  | |
 |   |   |   |   |   |  |  | |
