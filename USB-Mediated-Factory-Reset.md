@@ -18,6 +18,7 @@ These instructions might be required if you are having trouble setting up your S
 - The worms will continue to chase each other for a 30-60 seconds and then a series of 4 digit LED status codes will appear on the sphere. 
 
 These status codes indicate what the sphere is doing at a given point in time during the factory reset process. A guide to what each of the codes means can be found in this gist - https://gist.github.com/jonseymour/c0a3c4a0bed7cf763a4b29
+(Alternative Gist can be found here [[https://gist.github.com/Grayda/cc9247cdce87615c0f0d]]
 
 This process will take around 15 minutes to complete, perhaps a little longer if it decides it needs to use the network although this usually won’t be necessary in the case of a USB-mediated reset.
 
