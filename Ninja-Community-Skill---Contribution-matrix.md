@@ -27,6 +27,8 @@ Fields:
 
 **Block** - Do you own or wish to develop for the Ninja Block ?
 
+**Design UX** - Do you have any Design or User experience skills ?
+
 **Feature 1 - Feature xx** - To be replaced with the name of a task / project to which you wish to contribute...(The Features should be determined by consensus) 
 
 
