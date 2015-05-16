@@ -94,4 +94,5 @@
 * Error messages - Martyn to document.
 * Reset Modes - [[reset button modes|http://github.com/Grayda/sphere-documentation/wiki/reset button modes]]
  * [[USB Mediated Factory Reset]]
+  * Creating your own factory reset image
 * LED Images and their meaning - [[LED Images and their meaning|http://github.com/Grayda/sphere-documentation/wiki/LED Images and their meaning]]
