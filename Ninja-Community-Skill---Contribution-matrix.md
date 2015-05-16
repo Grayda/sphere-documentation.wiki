@@ -31,11 +31,11 @@ Fields:
 
 
 
-|Name| Coder Skill Set | Doc. Skill |Sphere|Block|Trilateration|Sphere framework documentation
-|---|---|---|---|---|---|---|
-|  Martyn (Mdub) |No|Yes |Yes |Yes |Yes - Doc Only. |Yes
-|  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Yes| Yes |
-|  Ravi (RTR) |c, python, go, rust| Yes| Yes| No| No|Yes|
-|  Paul (paulcull)| nodejs, some go|Yes|Yes|Yes|No|Yes|
+|Name| Coder Skill Set | Doc. Skill |Sphere|Block|Trilateration|Sphere framework documentation|Design|UX
+|---|---|---|---|---|---|---|---|---
+|  Martyn (Mdub) |No|Yes |Yes |Yes |Yes - Doc Only. |Yes||
+|  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Yes| Yes |||
+|  Ravi (RTR) |c, python, go, rust| Yes| Yes| No| No|Yes|||
+|  Paul (paulcull)| nodejs, some go|Yes|Yes|Yes|No|Yes|No|No
 |   |   |   |   |   |  |  |
 |   |   |   |   |   |  |  |
