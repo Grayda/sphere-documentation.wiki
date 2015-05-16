@@ -20,3 +20,7 @@ $device/CAE2A544DDE3/TEMPPATH/rssi {"params":[{"device":"CAE2A544DDE3","waypoint
 * `node/[sphere serial number]/#` - Stuff going on on your Sphere (e.g. what drivers are doing etc.)
 * `$thing/[thing ID]/channel/on-off/event/state` - A topic about the state of the on-off channel (?)
 * `$device/+/TEMPPATH/rssi` - Shows the activity of every waypoint (including the Sphere) and includes info like [[RSSI|http://en.wikipedia.org/wiki/RSSI]]
+
+## Subscribing to MQTT topics remotely
+ * Install mosquitto, then run `mosquitto_sub -h ninjasphere.local -v -t '#'`
+ * Several GUI tools exist, including [[mqtt.fx|http://mqttfx.jfx4ee.org/]], [[MQTTLens for Chrome|https://chrome.google.com/webstore/detail/mqttlens/hemojaaeigabkbcookmlgmdigohjobjm?hl=en]] and others
