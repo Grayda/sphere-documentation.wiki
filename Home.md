@@ -8,8 +8,8 @@ If you'd like to be part of this project, please feel free to add to the wiki. S
 
 Check [[Things we'd like documented|Things we'd like documented]] first
 
-[[Trello board|https://trello.com/openninja]] created by Paul Cullender
+[[Trello board|https://trello.com/openninja]] created by Paul Cullender - Useful for feature requests
 
 [[Meetup.com page for Ninja Sphere / Block meetups|http://www.meetup.com/Everything-Ninja-Blocks-and-Ninja-Sphere-Meetup/]] created by TriggerZ
 
-[[JIRA issue tracking|https://ninjasphere.atlassian.net/]] created by Gert Jan van de Streek
+[[JIRA issue tracking|https://ninjasphere.atlassian.net/]] created by Gert Jan van de Streek - For tracking bugs and other issues with the Sphere
