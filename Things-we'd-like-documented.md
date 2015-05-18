@@ -5,8 +5,8 @@
 ---
 ### Building & Debugging
 
-* Setting up Development environment
- * [[ Ninja Blog Link - Setting up your Ninja Sphere development environment|http://blog.ninjablocks.com/updates/setting-up-your-ninja-sphere-development-environment/]]
+* ~~[Setting up Development environment](https://github.com/Grayda/sphere-documentation/wiki/Setting-up-Development-environment)~~
+ * ~~[[ Ninja Blog Link - Setting up your Ninja Sphere development environment|http://blog.ninjablocks.com/updates/setting-up-your-ninja-sphere-development-environment/]]~~
 * Building source files on x86 / x64 / arm targets
  * [[Forum Link - Cross-compiling Go code (develop on Mac, run on Ninja Sphere)|https://discuss.ninjablocks.com/t/cross-compiling-go-code-develop-on-mac-run-on-ninja-sphere/3190]]
 * [[Debugging apps locally]]
