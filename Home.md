@@ -1,11 +1,15 @@
-Welcome to the sphere-documentation wiki!
+Welcome to the sphere-documentation wiki! This wiki (and eventually, the repo itself) will be used to document the various parts of the Ninja Sphere including MQTT topics, the go-ninja API and other various hardware / software in use on the [[Ninja Blocks|http://ninjablocks.com]]' Ninja Sphere.
 
-For a list of things that need documenting, please check [[Things we'd like documented|Things we'd like documented]]
+If you'd like to be part of this project, please feel free to add to the wiki. See the links below to get started
+
+
 
 ## Resources and links
+
+Check [[Things we'd like documented|Things we'd like documented]] first
 
 [[Trello board|https://trello.com/openninja]] created by Paul Cullender
 
 [[Meetup.com page for Ninja Sphere / Block meetups|http://www.meetup.com/Everything-Ninja-Blocks-and-Ninja-Sphere-Meetup/]] created by TriggerZ
 
-[[JIRA issue tracking|https://ninjasphere.atlassian.net/]] created by Gert Jan van de Stre
+[[JIRA issue tracking|https://ninjasphere.atlassian.net/]] created by Gert Jan van de Streek
