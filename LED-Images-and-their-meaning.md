@@ -2,15 +2,15 @@ This article describes various icons and animations that might be displayed on t
 
 You can read about one of the following topics.
 
-- ... it displays a phone icon
-- ... it displays a blue spinner icon
-- ... it displays a spheramid icon with a red-cross above it
-- ... the clock has the wrong time
-- ... my things are not visible on the LED matrix
-- ... it is displaying a sequence of blue, 4-digit LED codes
-- ... two 'worms' are chasing each other around the perimeter of the LED matrix
+- [... it displays a phone icon](#-it-displays-a-phone-icon)
+- [... it displays a blue spinner icon](#-it-displays-a-blue-spinner-icon)
+- [... it displays a spheramid icon with a red-cross above it](#-it-displays-a-spheramid-icon-with-a-red-cross-above-it)
+- [... the clock has the wrong time](#-the-clock-has-the-wrong-time)
+- [... my things are not visible on the LED matrix](#-my-things-arent-visible-on-the-led-matrix)
+- [... it is displaying a sequence of blue, 4-digit LED codes](#-it-is-displaying-a-sequence-of-blue-4-digit-led-codes)
+- [... two 'worms' are chasing each other around the perimeter of the LED matrix](#-two-worms-are-chasing-each-other-around-the-perimeter-of-the-led-matrix)
 
-**... it displays a phone icon**
+###... it displays a phone icon
 
 **What is happening in this state?**
 
@@ -44,7 +44,7 @@ If the WiFi settings of the network have not changed and you believe the WiFi ro
 
 If you find that the phone icon is appearing repeatedly and persistently on your Ninja Sphere and requires a reboot to fix it, please contact support@ninjablocks.com for further advice. You might also consider requesting the 5GHz fix described in the linked article since this may help in cases where the Ninja Sphere is accidentally connecting to a 5GHz WiFi network.
 
-**... it displays a blue spinner icon**
+###... it displays a blue spinner icon
 
 **What is happening this state?**
 
@@ -56,7 +56,7 @@ Assuming that the blue spinner icon persists for a long periods following the re
 
  "[HOWTO]: Resume an incomplete setup process (A)".
  
-**... it displays a spheramid icon with a red cross above it**
+###... it displays a spheramid icon with a red cross above it
 
 **What is happening this state?**
 
@@ -93,7 +93,7 @@ If you have replaced your primary Ninja Sphere with a replacement, you may need 
 
 You can do this by logging into https://api.ninja.sphere with the same credentials you use to login to your Ninja Sphere app and then select the serial number of the old Ninja Sphere and then press the "Unpair" button.
 
-**... the clock has the wrong time**
+###... the clock has the wrong time
 
 **What is happening in this state?**
 
@@ -109,7 +109,7 @@ To display the correct local clock time, please follow the procedure documented 
  
 to ensure that the correct location is associated with your Ninja Blocks site.
 
-**... my things aren't visible on the LED matrix**
+###... my things aren't visible on the LED matrix
 
 **What is happening in this state?**
 
@@ -152,7 +152,7 @@ A good way to test this is to ensure that both Ninja Spheres are switched on and
 
 If none of the above explanations explain why your thing is not controllable from the LED matrix and particularly if it has been controllable in the past, consider performing a reboot of your Ninja Sphere using the"green reset" process. Finally, if none of this has worked, send an e-mail to support@ninjablocks.com requesting additional assistance.
 
-**... it is displaying a sequence of blue, 4-digit LED codes**
+###... it is displaying a sequence of blue, 4-digit LED codes
 
 **What is happening in this state?**
 
@@ -172,7 +172,7 @@ Try to avoid power cycling the Ninja Sphere while the worms are displayed at the
 
 For more information about the factory reset process, refer to the linked article.
 
-**... two 'worms' are chasing each other around the perimeter of the LED matrix**
+###... two 'worms' are chasing each other around the perimeter of the LED matrix
 
 **What is happening in this state?**
 
