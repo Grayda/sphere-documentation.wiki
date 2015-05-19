@@ -1,5 +1,6 @@
 ### How to Write and Publish the documentation
 * Sphinx & Ninja theme
+* [[Images in documentation]]
 * Publishing and hosting the documentation
 
 ---
