@@ -2,7 +2,7 @@
 
 This document will focus on how to write and debug a driver on the Ninja Sphere (or on a local development machine). For information on setting up a development environment, please consult [[LINK TO PAGE HERE]]. For developing in other languages, please see [[LINK TO OTHER PAGE HERE]]
 
-This page assumes you've got Go installed, are reasonably familiar with it, and set up for cross-compiling to linux/arm
+This page assumes you've got Go installed, are reasonably familiar with it, and set up for cross-compiling to linux/arm. If you'd like to learn Go, check out [[Go's tour|http://tour.golang.org/]]. Also of use is [[this tutorial on channels in go|http://golangtutorials.blogspot.com.au/2011/06/channels-in-go.html]] and [[this tutorial on structs in golang|https://gobyexample.com/structs]]
 
 **Tools used in this document**
 
@@ -18,7 +18,7 @@ This page assumes you've got Go installed, are reasonably familiar with it, and 
 
 `go get github.com/ninjasphere/go-ninja`
 
-When it's done, you should be ready to start writing drivers. For help running your driver locally or on your Sphere, please see [[INSERT LINK HERE]]
+When it's done, you should be ready to start writing drivers. For help running your driver locally or on your Sphere, please see [[Debugging Apps Locally]]
 
 In your new folder, create a file called `main.go` and add this code in:
 
