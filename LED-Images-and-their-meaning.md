@@ -11,6 +11,7 @@ You can read about one of the following topics.
 - [... two 'worms' are chasing each other around the perimeter of the LED matrix](#-two-worms-are-chasing-each-other-around-the-perimeter-of-the-led-matrix)
 
 ###... it displays a phone icon
+![The phone icon](http://i.imgur.com/D2yHUqt.gif)
 
 **What is happening in this state?**
 
@@ -45,6 +46,7 @@ If the WiFi settings of the network have not changed and you believe the WiFi ro
 If you find that the phone icon is appearing repeatedly and persistently on your Ninja Sphere and requires a reboot to fix it, please contact support@ninjablocks.com for further advice. You might also consider requesting the 5GHz fix described in the linked article since this may help in cases where the Ninja Sphere is accidentally connecting to a 5GHz WiFi network.
 
 ###... it displays a blue spinner icon
+![Blue spinner](http://i.imgur.com/KVL5dK7.gif)
 
 **What is happening this state?**
 
@@ -57,6 +59,8 @@ Assuming that the blue spinner icon persists for a long periods following the re
  "[HOWTO]: Resume an incomplete setup process (A)".
  
 ###... it displays a spheramid icon with a red cross above it
+
+![An orphaned Sphere](http://i.imgur.com/IzIoliA.gif)
 
 **What is happening this state?**
 
