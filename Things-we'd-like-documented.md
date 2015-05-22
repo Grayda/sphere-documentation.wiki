@@ -50,7 +50,8 @@
 
 ---
 ### BLE and BLE tags
- * Custom firmware on the tags?
+* [[Info about BLE|BLE]]
+* Custom firmware on the tags?
 * The Cloud
 * Pairing process
 * Factory reset process
