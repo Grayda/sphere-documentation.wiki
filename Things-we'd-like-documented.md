@@ -80,7 +80,7 @@
   - lamp
   - tv
   - node
-  - How to add new ones
+  - [[How to add new ones|How to add new channels]]
 
 ---
 ### Sphere Apps
