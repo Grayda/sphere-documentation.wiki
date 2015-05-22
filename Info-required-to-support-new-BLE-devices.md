@@ -25,4 +25,5 @@ In order to support newer BLE devices, you'll need BLE descriptors (see [[this s
 
 This makes BLE development a little more time consuming, as you have to create a pull request to get your modifications added to the driver, instead of just writing your own driver and publishing it (as you already can with apps and drivers)
 
-The Sphere implements the [[Generic Attribute Protocol (GATT)|http://en.wikipedia.org/wiki/List_of_Bluetooth_profiles#Generic_Attribute_Profile_.28GATT.29]]
+The Sphere implements the [[Generic Attribute Protocol (GATT)|http://en.wikipedia.org/wiki/List_of_Bluetooth_profiles#Generic_Attribute_Profile_.28GATT.29]] as evidenced [[here|https://github.com/ninjasphere/driver-go-blecombined/blob/master/FlowerPowerDevice.go#L13]] and [[here|https://github.com/ninjasphere/gatt]]
+
