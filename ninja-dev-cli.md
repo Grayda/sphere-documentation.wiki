@@ -7,7 +7,7 @@ To use the dev-cli, simply run`go get github.com/ninjasphere/ninja-dev-cli/ninja
 `cd /path/to/yourdriver`
 `/path/to/ninja-dev-cli/ninja/ninja build .`
 
-The first build will take a LONG time (it has to download a few docker images, so use a fast internet connection with lots of data, because you'll need 1gb or more
+The first build will take a LONG time (it has to download a few docker images, so use a fast internet connection with lots of data, because you'll need 1gb or more. If installation fails, restart your system and try the command again.
 
 After the first build, subsequent builds shouldn't take as long, and will output some various binaries in your driver folder. See [[this post|https://discuss.ninjablocks.com/t/beta-preview-ninja-sphere-cli-for-building-packaging-apps-drivers/3400]] and [[this blog post|http://blog.ninjablocks.com/updates/setting-up-your-ninja-sphere-development-environment/]] for more information
 
