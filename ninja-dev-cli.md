@@ -1,0 +1,12 @@
+`ninja-dev-cli` is a wrapper for various build tools that outputs snappy and deb packages, ready for deployment on the Sphere
+
+Make sure you have docker and golang installed on your machine. Use `wget -qO- https://get.docker.com/ | sh` to download and install Docker for your operating system. Use [[boot2docker|https://github.com/boot2docker/boot2docker]] for Mac and Windows
+
+To use the dev-cli, simply run`go get github.com/ninjasphere/ninja-dev-cli/ninja` to get and build the ninja binary. Then simply call
+
+`cd /path/to/yourdriver`
+`/path/to/ninja-dev-cli/ninja/ninja build .`
+
+The first build will take a LONG time (it has to download a few docker images, so use a fast internet connection with lots of data, because you'll need 1gb or more
+
+After the first build, subsequent builds shouldn't take as long, and will output some various binaries in your driver folder. See [[this post|https://discuss.ninjablocks.com/t/beta-preview-ninja-sphere-cli-for-building-packaging-apps-drivers/3400]] and [[this blog post|http://blog.ninjablocks.com/updates/setting-up-your-ninja-sphere-development-environment/]] for more information
