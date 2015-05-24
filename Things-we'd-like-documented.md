@@ -13,6 +13,7 @@
 * [[Debugging apps locally]]
 * Useful command line tools
  * [[ Removing Devices from Sphere|https://discuss.ninjablocks.com/t/removing-old-devices/3456/4]]
+ * [[ninja-dev-cli]]
 
 ---
 ### The Sphere app
