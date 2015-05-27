@@ -12,6 +12,8 @@ If Ninja Blocks has delivered on an item, please use the wiki to cross it out, b
     - Trilateration
     - Z-wave / 433MHz / other integration into Sphere
   * Basically, a high-level overview of "where we are right now", with an idea of what the low-hanging-fruit is. It would be good for the project to get some visible quick wins.
+* Could NB work with @Grayda to patch up and get sphere-installer on all Spheres?
+ * Purpose: Would make driver installation SO much easier, at least in the interim while we work out Snappy / app 
 * Dump from JIRA issue tracker?
  * Purpose: So the community can start working on fixing and adding already reported issues and features
 * A rough idea of how many more repos are to be opened up?
