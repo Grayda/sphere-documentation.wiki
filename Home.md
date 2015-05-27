@@ -6,7 +6,7 @@ If you'd like to be part of this project, please feel free to add to the wiki. S
 
 ## Resources and links
 
-Check [[Things we'd like documented|Things we'd like documented]] first
+Check [[Things we'd like documented|https://github.com/Grayda/sphere-documentation/wiki/%5B%5BStart-here-%5D%5D-Things-we'd-like-documented]]
 
 [[Trello board|https://trello.com/openninja]] created by Paul Cullender - Useful for feature requests
 
