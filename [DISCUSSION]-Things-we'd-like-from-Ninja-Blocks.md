@@ -6,6 +6,12 @@ If Ninja Blocks has delivered on an item, please use the wiki to cross it out, b
 
 ### Requests for items
 
+* Status Update
+  * A briefing to determine what major pieces of work were underway when the plug was pulled, their progress and what is needed to complete them. For example:
+    - Snappy images for Ninja Blocks
+    - Trilateration
+    - Z-wave / 433MHz / other integration into Sphere
+  * Basically, a high-level overview of "where we are right now", with an idea of what the low-hanging-fruit is. It would be good for the project to get some visible quick wins.
 * Dump from JIRA issue tracker?
  * Purpose: So the community can start working on fixing and adding already reported issues and features
 * A rough idea of how many more repos are to be opened up?
@@ -13,3 +19,4 @@ If Ninja Blocks has delivered on an item, please use the wiki to cross it out, b
 * Access to ninjasphere github org?
  * If nobody at Ninja Blocks is watching github.com/ninjasphere, no merges, pull requests etc. can take place. @Grayda suggested getting access to the github NinjaSphere organisation so the community can merge etc.. Also suggested forking all repos to a community organisation, though there is a ton of work involved to ensure all sphere related code is using community versions
  * Purpose: To work out how Sphere development can continue, in case NS GitHub is not touched ever again (worst case scenario :))
+* Access to the iOS and Android codebases, and either the appropriate Ninja iOS / Google Play accounts, or the ability to transfer the apps to community-owned accounts.
