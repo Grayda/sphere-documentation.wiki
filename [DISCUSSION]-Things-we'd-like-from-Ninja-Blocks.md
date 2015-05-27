@@ -6,9 +6,10 @@ If Ninja Blocks has delivered on an item, please use the wiki to cross it out, b
 
 ### Requests for items
 
-* Dump from JIRA issue tracker
+* Dump from JIRA issue tracker?
  * Purpose: So the community can start working on fixing and adding already reported issues and features
-* A rough idea of how many more repos are to be opened up
+* A rough idea of how many more repos are to be opened up?
  * Purpose: To know if we can press forward with adding features, or wait for necessary components to be opened up
-* If nobody at Ninja Blocks is watching github.com/ninjasphere, no merges, pull requests etc. can take place. @Grayda suggested getting access to the github NinjaSphere organisation so the community can merge etc.. Also suggested forking all repos, though there is a ton of work involved.
+* Access to ninjasphere github org?
+ * If nobody at Ninja Blocks is watching github.com/ninjasphere, no merges, pull requests etc. can take place. @Grayda suggested getting access to the github NinjaSphere organisation so the community can merge etc.. Also suggested forking all repos to a community organisation, though there is a ton of work involved to ensure all sphere related code is using community versions
  * Purpose: To work out how Sphere development can continue, in case NS GitHub is not touched ever again (worst case scenario :))
