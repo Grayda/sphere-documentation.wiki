@@ -23,3 +23,7 @@ If Ninja Blocks has delivered on an item, please use the wiki to cross it out, b
  * Purpose: To work out how Sphere development can continue, in case NS GitHub is not touched ever again (worst case scenario :))
 * Access to the iOS and Android codebases, and either the appropriate Ninja iOS App Store / Google Play accounts, or the ability to transfer the apps to community-owned accounts.
  * Note from @Grayda: No need to have Ninja Blocks iOS / Google Play accounts, as any developer can sign up for either and post their own version, perhaps after Ninja Blocks hides their version to avoid confusion (or we rename the community version). iOS and Android codebases being released by Mark Wolfe, apparently? (after license checks etc.?)
+* Quick high-level overview of how the company is doing
+ * Specifically, who is still dropping by, how interested they are / how much time they can dedicate to helping out the community, plus some broad info on how loan applications are going
+ * Purpose: To find out if we need to "work around" people (e.g. if Sam isn't active, we need to find out info about machine learning on our own, instead of trying to ask him about it). Loan info etc., can help us gauge how many people will get a Sphere or how involved we get in this project.
+ * Note: Nothing too specific needed (e.g. no exact dollar values, but an update on how things are looking in general)
