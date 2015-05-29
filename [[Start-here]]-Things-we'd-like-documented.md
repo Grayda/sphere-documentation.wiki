@@ -42,6 +42,7 @@
  * Component 'Picture' - demonstrate the logical and physical component architecture
  * The "core" of the Sphere? 
  * Is this the same as the sphere-director on the Ninja Sphere?
+* Running drivers on slave / master Spheres.
 
 ---
 ### sphere-go-led-controller (LED matrix and gesture controller)
