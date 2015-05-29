@@ -31,15 +31,21 @@ If you are trying this and do not see 'grey', then make sure that you release th
 
 **Halt**
 
+![Halt icon](http://i.imgur.com/U2QZlYA.gif)
+
 The new "grey" mode allows you to ask the Ninja Sphere to shut itself down without rebooting. This might be useful when you need to unplug a Ninja Sphere to move it to another room and is slightly safer than simply removing the power.
 
 **Reboot**
+
+![Reboot icon](http://i.imgur.com/QZyvTPZ.gif)
 
 The "green reset", as before, allows you to reboot the Ninja Sphere. We'd like to reduce the number of times you have to do this, but until we have that sorted, it will occasionally be necessary to reboot the Ninja Sphere manually. 
 
 For example, after receiving the March 9 update, it may be necessary to use the "green reset" to get access to the new Presets and Scheduler functionality. The "green reset" is generally safer than power cycling the sphere, since with a reboot we can guarantee the file systems are properly synced where as a power cycle may corrupt the file system in a way that will require a full factory reset.
 
 **Unpair**
+
+![Unpair icon](http://i.imgur.com/khN6lab.gif)
 
 The "yellow" reset allows you to return the Ninja Sphere to an unpaired state. This reset does the following things:
 
@@ -63,6 +69,10 @@ In detail it does this:
 * ensures that the Sphere has recovery media available locally or downloads it from the network (or from aUSB key)
 * boots into the recovery system
 * reimages the root, data and boot partitions.
+
+**Factory Rest**
+
+![Factory reset icon](http://i.imgur.com/YOn4I4C.gif)
 
 The "red reset" resets the Sphere's configuration to factory state, like the "yellow reset" but it also resets the software to the initial factory state. The software will then be updated to the current state by the updates phase of the pairing process.
 
