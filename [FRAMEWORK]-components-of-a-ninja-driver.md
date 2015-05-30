@@ -3,8 +3,31 @@
 **[Work in progress. Don't read yet]**
 
 
+**STEP 1:** 
+
+CREATE MQTT CONNECTION (name of the connection would be `id` attribute in `package.json`) 
+
+**STEP 2:** 
+
+EXPORT THE DRIVER
+
+- [ ] Subscribes to this topic
+```
+topic := fmt.Sprintf("$node/%s/driver/%s", config.Serial(), driver.GetModuleInfo().ID)
+
+_, err = s.client.Subscribe(topic, func(topic string, payload []byte) {
+		s.serveRequest(topic, payload)
+	})
+```
+
+- [ ] RPC Server registers all the methods supported using [driver schema file](https://github.com/ninjasphere/schemas/blob/master/service/driver.json)
+
+- [ ] RPC Client calls the 'Start' method of the driver (RPC Server has already registered this method using the schema file)
 
 
+
+
+--------------------------------------------------------------------------------------------------------
 
 Similar to classes in Object oriented programming, embedding **DriverSupport**, **FakeDriverConfig** structs will make **FakeDriver** Struct inherit the properties of **DriverSupport** and **FakeDriverConfig**.
 
