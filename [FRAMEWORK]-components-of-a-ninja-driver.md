@@ -1,7 +1,5 @@
 **```This document gives info about the working model of a ninjasphere driver/module which might help developers the design```**
 
-**[Work in progress. Don't read yet]**
-
 
 ######STEP 1:
 
@@ -113,6 +111,12 @@ topic := fmt.Sprintf("$device/%s/channel/%s", device.GetDeviceInfo().ID, id)
 - [ ] Register RPC server with all the methods defined in the schema
 
 --------------------------------------------------------------------------------------------------------
+####FLOWCHART
+
+
+![driver framework](http://i.imgur.com/yTyclxg.png)
+--------------------------------------------------------------------------------------------------------
+
 
 ####DRIVER STRUCTS
 
