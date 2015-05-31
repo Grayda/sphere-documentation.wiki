@@ -1,4 +1,4 @@
-**```This document gives info about the working model of a ninjasphere driver/module which might help developers create drivers in other programming languages```**
+**```This document gives info about the working model of a ninjasphere driver/module which might help developers the design```**
 
 **[Work in progress. Don't read yet]**
 
@@ -89,23 +89,41 @@ _, err = s.client.Subscribe(topic, func(topic string, payload []byte) {
 		s.serveRequest(topic, payload)
 })
 ```
-- [ ] Extract methods and services from [device schema] (https://github.com/ninjasphere/schemas/blob/master/service/device.json) and register RPC server to these methods
+- [ ] Extracts methods and services from [device schema] (https://github.com/ninjasphere/schemas/blob/master/service/device.json) and register RPC server to these methods
 
 
+######STEP 6:
 
+DRIVER EXPORTS THE CHANNEL
 
+```
+err = d.Conn.ExportChannel(device, device.onOffChannel, "on-off")
+if err != nil {
+	log.Fatalf("Failed to export fake light on off channel %d: %s", i, err)
+}
+```
+
+- [ ] Subscribes to this topic
+```
+topic := fmt.Sprintf("$device/%s/channel/%s", device.GetDeviceInfo().ID, id)
+```
+
+- [ ] Get [appropriate schema based on protocol](https://github.com/ninjasphere/schemas/tree/master/protocol). 
+
+- [ ] Register RPC server with all the methods defined in the schema
 
 --------------------------------------------------------------------------------------------------------
 
-Similar to classes in Object oriented programming, embedding **DriverSupport**, **FakeDriverConfig** structs will make **FakeDriver** Struct inherit the properties of **DriverSupport** and **FakeDriverConfig**.
+####DRIVER STRUCTS
+
 
 ```
-type FakeDriver struct {
+type FakeDriver struct { //**FakeDriver** Struct inherit the properties of **DriverSupport** and **FakeDriverConfig**
 	support.DriverSupport
 	config *FakeDriverConfig
 }
 
-// ModuleSupport is contains implementations of methods that are common to all modules whether they
+// ModuleSupport contains implementations of methods that are common to all modules whether they
 // be apps or drivers. It provides access to, the module information, the logger and the connection
 // to the local message bus.
 
@@ -153,12 +171,5 @@ type Connection struct {
 }
 ```
 
-##### 1. RPC CLIENT
-
-##### 2. RPC SERVER
 
 
-## COMPONENTS OF A NINJA DRIVER
-
-* `Info           *model.Module    `
-* `NinaConnection *ninja.Connection`
