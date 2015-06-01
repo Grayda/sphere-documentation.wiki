@@ -1,5 +1,7 @@
 **```This document gives info about the working model of a ninjasphere driver/module which might help developers the design```**
 
+**[Needs to be reviewed. Anyone?]**
+
 ####WHAT DOES A DRIVER DO?
 
 ######STEP 1:
@@ -121,6 +123,7 @@ topic := fmt.Sprintf("$device/%s/channel/%s", device.GetDeviceInfo().ID, id)
 
 ####DRIVER STRUCTS
 
+**[ACTION: Add description to important struct elements]**
 
 ```
 type FakeDriver struct { //**FakeDriver** Struct inherit the properties of **DriverSupport** and **FakeDriverConfig**
