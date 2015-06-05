@@ -11,3 +11,5 @@ To use the configuration, export with something like:
 	d.Conn.MustExportService(&configService{d}, "$driver/"+info.ID+"/configure", &model.ServiceAnnouncement{
 		Schema: "/protocol/configuration",
 	})
+
+TODO: find list of `DisplayClass` values
