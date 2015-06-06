@@ -15,3 +15,5 @@
 [[Milight Driver by RTR|https://github.com/kteza1/ninjasphere-limitlessled]]
 
 [[sphere-orvibo by Grayda|http://github.com/grayda/sphere-orvibo]]
+
+[[Yeelight Sunflower smart light bulbs by lindsaymarkward|https://github.com/lindsaymarkward/sphere-yeelight]]
