@@ -13,4 +13,4 @@ After the first build, subsequent builds shouldn't take as long, and will output
 
 There is currently a bug (as of 27-05-15) where the app doesn't copy and compile `files` in `package.json` when building deb files. A pull request has been made, but in the meantime, checkout `github.com/grayda/ninja-dev-cli` and use that. Paths for deb files are also hard-coded to /opt/ninjablocks. This has been fixed in the pull request. 
 
-**NB: If your driver starts with "driver-", the resulting snap or deb file will install to `/opt/ninjablocks/drivers`. Anything else will install to `/opt/ninjablocks/apps`. @Grayda is working on a pull request to override this, plus a way to override the installation folder (to something more suitable, like /data/sphere/user-autostart)**
+**NB: If your driver starts with "driver-", the resulting snap or deb file will install to `/opt/ninjablocks/drivers`. Anything else will install to `/opt/ninjablocks/apps`. If you wish to override this, please run `go get github.com/grayda/ninja-dev-cli/ninja` and use that instead, at least until the pull request is approved**
