@@ -31,3 +31,8 @@ See https://gist.github.com/geksilla/6543145 (or other lists), but this includes
 (perhaps some of these don't work)
 
 It seems that the class of `PrimaryAction` can't be changed.
+
+TODO (hacking, updating UI code at https://github.com/ninjasphere/sphere-ui): 
+ - make it so we can customise class of PrimaryAction
+ - make OptionGroupOtion items selectable using space bar (as a 'real' HTML form would be)
+ - make layout more flexible? (see questions at: https://discuss.ninjablocks.com/t/configuration-screens-tips-questions/3722)
