@@ -1,7 +1,7 @@
 **Help wanted from someone who has a better understanding of MQTT!**
 
 * MQTT is on port 1883
-* Runs [[Mosquitto|http://mosquitto.org/]]
+* Runs [[Mosquitto|http://mosquitto.org/]] (https://discuss.ninjablocks.com/t/today-i-learned-about-mqtt/654/6)
 * MQTT used for almost everything?
  * [[Announcements from drivers that a config page on Labs should be shown|https://github.com/Grayda/sphere-orvibo/blob/master/driver.go#L115-L117]]
  * Data from waypoints published via MQTT
