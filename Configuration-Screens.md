@@ -16,19 +16,19 @@ E.g. to get the lightbulb icon, use `DisplayIcon: "lightbulb-o"` since there is 
 
 See all the icons at: http://fortawesome.github.io/Font-Awesome/icons/
 
-It appears that `DisplayClass` can have a value from Bootstrap's collection of btn-* without the "btn-" at the start.
-See https://gist.github.com/geksilla/6543145 (or other lists), but this includes:
-.btn-default
-.btn-primary
-.btn-warning
-.btn-danger
-.btn-success
-.btn-info
-.btn-link
-.btn-lg
-.btn-xs
-.btn-block
-(perhaps some of these don't work)
+It appears that `DisplayClass` can have a value from Bootstrap's collection of btn-* without the "btn-" at the start, which is:
+* default
+* primary
+* warning
+* danger
+* success
+* info
+* link (looks like text, not a button)
+* lg (large)
+* xs (small)
+* block
+Here's a screenshot of all these buttons from in Chrome browser:
+![DisplayClass styles](http://i.imgur.com/KTKQjfL.png)
 
 It seems that the class of `PrimaryAction` can't be changed.
 
