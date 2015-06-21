@@ -39,6 +39,6 @@ Fields:
 |  Karl (Vertikar) | Perl, PHP  | Yes  | Yes  | Yes   | Yes| Yes ||
 |  Ravi (RTR) |c, python, go, rust| Yes| Yes| No| No|Yes||
 |  Paul (paulcull)| nodejs, some go|Yes|Yes|Yes|No|Yes|No|
-|  Lindsay (lindsaymarkward) | Python, C/C++, Java, HTML, CSS | Yes, HTML, MD | Yes | No/maybe | No | Yes | Yes |
-|  David Gray (Grayda) |  HTML / CSS / PHP / Javascript, Golang, node.js, VB.NET | Yes / maybe  |  Yes (2x, may soon be 3x or 4x) | Yes (Pi Crust) | Yes (?)  | Yes | Yes | |
+|  Lindsay (lindsaymarkward) | Python, C/C++, Java, HTML, CSS, Go | Yes, HTML, MD | Yes | No | No | Yes | Yes |
+|  David Gray (Grayda) |  HTML / CSS / PHP / Javascript, Go, node.js, VB.NET | Yes / maybe  |  Yes (2x, may soon be 3x or 4x) | Yes (Pi Crust) | Yes (?)  | Yes | Yes | |
 |   |   |   |   |   |  |  | |
