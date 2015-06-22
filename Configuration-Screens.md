@@ -36,3 +36,4 @@ TODO (hacking, updating UI code at https://github.com/ninjasphere/sphere-ui):
  - make it so we can customise class of PrimaryAction
  - make OptionGroupOtion items selectable using space bar (as a 'real' HTML form would be)
  - make layout more flexible? (see questions at: https://discuss.ninjablocks.com/t/configuration-screens-tips-questions/3722)
+ - I don't see a regular drop-down list (select / option in HTML) - make one
