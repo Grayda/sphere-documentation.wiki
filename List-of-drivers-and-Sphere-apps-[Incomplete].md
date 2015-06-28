@@ -8,12 +8,14 @@
 [[sphere-installer by Grayda|http://github.com/Grayda/sphere-installer]]
 
 ## Drivers
-[[LG TV Driver by mcmadhatter|https://github.com/mcmadhatter/driver-lg-tv]]
+[[LG TV driver by mcmadhatter|https://github.com/mcmadhatter/driver-lg-tv]]
 
 [[LightwaveRF Wifilink driver by mcmadhatter|https://github.com/mcmadhatter/sphere-lwrf]]
 
-[[Milight Driver by RTR|https://github.com/kteza1/ninjasphere-limitlessled]]
+[[Milight driver by RTR|https://github.com/kteza1/ninjasphere-limitlessled]]
 
 [[sphere-orvibo by Grayda|http://github.com/grayda/sphere-orvibo]]
 
 [[Yeelight Sunflower smart light bulbs by lindsaymarkward|https://github.com/lindsaymarkward/sphere-yeelight]]
+
+[[Yamaha AV Receiver driver by lindsaymarkward|https://github.com/lindsaymarkward/sphere-yamaha]]
