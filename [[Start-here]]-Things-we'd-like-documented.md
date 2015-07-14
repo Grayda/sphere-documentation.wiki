@@ -41,7 +41,7 @@
 * [[sphere-nodejs-director|https://github.com/ninjasphere/sphere-nodejs-director]]
  * Component 'Picture' - demonstrate the logical and physical component architecture
  * The "core" of the Sphere? 
- * Is this the same as the sphere-director on the Ninja Sphere?
+ * Is this the same as the sphere-director on the Ninja Sphere? (Lindsay adds: looks like it is. Jon said on forum: "This was intended to be a replacement for the nodejs director but we never completely finished testing it." - now opened up on GitHub - https://github.com/ninjasphere/sphere-director)
 * Running drivers on slave / master Spheres.
 
 ---
