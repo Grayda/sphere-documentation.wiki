@@ -23,4 +23,4 @@ $device/CAE2A544DDE3/TEMPPATH/rssi {"params":[{"device":"CAE2A544DDE3","waypoint
 
 ## Subscribing to MQTT topics remotely
  * Install mosquitto, then run `mosquitto_sub -h ninjasphere.local -v -t '#'`
- * Several GUI tools exist, including [[mqtt.fx|http://mqttfx.jfx4ee.org/]], [[MQTTLens for Chrome|https://chrome.google.com/webstore/detail/mqttlens/hemojaaeigabkbcookmlgmdigohjobjm?hl=en]] and others
+ * Several GUI tools exist, including [[mqtt.fx|http://www.mqttfx.org/]], [[MQTTLens for Chrome|https://chrome.google.com/webstore/detail/mqttlens/hemojaaeigabkbcookmlgmdigohjobjm?hl=en]] and others
