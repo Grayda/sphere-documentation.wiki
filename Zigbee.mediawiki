@@ -4,13 +4,13 @@ Found on forums here: https://discuss.ninjablocks.com/t/other-zigbee-smart-socke
 
 To get these, you can run these commands:
 <pre>
-nservice driver-go-zigbee stop
+/opt/ninjablocks/bin/nservice driver-go-zigbee stop
 cd /opt/ninjablocks/drivers/driver-go-zigbee
 sudo DEBUG=t PATH=/opt/ninjablocks/bin:$PATH ./driver-go-zigbee 2>&1 | tee /tmp/driver-go-zigbee.log
 </pre>
 When you are done collecting log output, interrupt the driver with ctrl-C and then run:
 <pre>
-nservice driver-go-zigbee start
+/opt/ninjablocks/bin/nservice driver-go-zigbee start
 to start the normal driver up again.
 </pre>
 
