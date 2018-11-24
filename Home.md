@@ -10,6 +10,4 @@ Check [[Things we'd like documented|https://github.com/Grayda/sphere-documentati
 
 [[Trello board|https://trello.com/openninja]] created by Paul Cullender - Useful for feature requests
 
-[[Meetup.com page for Ninja Sphere / Block meetups|http://www.meetup.com/Everything-Ninja-Blocks-and-Ninja-Sphere-Meetup/]] created by TriggerZ
-
 [[JIRA issue tracking|https://ninjasphere.atlassian.net/]] created by Gert Jan van de Streek - For tracking bugs and other issues with the Sphere
